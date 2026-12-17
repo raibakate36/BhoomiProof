@@ -1,0 +1,26 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.idea/
+
+# Raw satellite imagery and datasets
+datasets/raw/*
+!datasets/raw/*.geojson
+!datasets/raw/.gitkeep
+
+# Processed satellite data
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# Geospatial raster files
+*.tif
+*.tiff
+*.jp2
+*.SAFE/
+
+# Python and editor files
+*.pyc
+.DS_Store
+Thumbs.db
