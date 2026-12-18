@@ -20,7 +20,7 @@ SCENES = {
 }
 
 # Classes considered unsuitable for NDVI analysis
-EXCLUDED_CLASSES = [0, 1, 2, 3, 7, 8, 9, 10, 11]
+excluded_classes = [0, 1, 2, 3, 6, 7, 8, 9, 10, 11]
 
 for date, scene in SCENES.items():
 
@@ -51,7 +51,7 @@ for date, scene in SCENES.items():
 
     valid_mask = (
         np.isfinite(ndvi) &
-        ~np.isin(scl_10m, EXCLUDED_CLASSES)
+        ~np.isin(scl_10m, excluded_classes)
     )
 
     masked_ndvi = np.where(valid_mask, ndvi, np.nan).astype("float32")
